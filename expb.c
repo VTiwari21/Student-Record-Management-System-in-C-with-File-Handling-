@@ -35,7 +35,7 @@ printf("enter number in cal: ");
 scanf("%d",&s3[i].mks.cal);    
 }
 FILE *ptr=NULL;
-ptr = fopen("D:\\Vaibhav_CE_BatchA_1st year\\TEST.txt","w");
+ptr = fopen("D:\\filelocation\\TEST.txt","w"); 
 for (int i = 0; i < n ;i++)
 {
 fprintf(ptr,"\n   student %d  \n",i+1);
@@ -55,3 +55,4 @@ fprintf(ptr,"%d",s3[i].mks.cal);
 fclose(ptr);
 return 0;
 }
+
